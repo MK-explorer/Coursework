@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="typing_game_final.vcxproj" Id="0b440133-7c47-4fb8-a40b-5705b993d050" />
+</Solution>

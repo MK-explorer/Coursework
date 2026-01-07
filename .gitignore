@@ -1,0 +1,12 @@
+.vs/
+.vs_backup/
+.vs123_backup/
+x64/
+Debug/
+Release/
+*.suo
+*.ipch
+*.user
+*.obj
+*.exe
+*.pdb
